@@ -10,7 +10,6 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.unit.dp
 import java.time.LocalDateTime
 import java.time.ZoneId
 import java.util.Locale
@@ -19,6 +18,7 @@ import tech.mmarca.openvitals.R
 import tech.mmarca.openvitals.domain.insights.Night
 import tech.mmarca.openvitals.domain.insights.SleepCoach
 import tech.mmarca.openvitals.domain.insights.SleepTip
+import tech.mmarca.openvitals.ui.theme.Spacing
 
 @Composable
 internal fun SleepCoachCard(state: SleepUiState) {
@@ -27,8 +27,8 @@ internal fun SleepCoachCard(state: SleepUiState) {
         .distinctBy { it.id }
         .map { Night(LocalDateTime.ofInstant(it.startTime, zone), LocalDateTime.ofInstant(it.endTime, zone)) }
     val plan = SleepCoach.plan(nights, LocalDateTime.now(), (state.dailyGoalHours * 60).roundToInt())
-    Card(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    Card(Modifier.fillMaxWidth().padding(horizontal = Spacing.lg, vertical = Spacing.sm)) {
+        Column(Modifier.padding(Spacing.lg), verticalArrangement = Arrangement.spacedBy(Spacing.sm)) {
             Text(stringResource(R.string.sleep_coach_title), style = MaterialTheme.typography.titleMedium)
             if (plan == null) {
                 Text(stringResource(R.string.sleep_coach_need_data))
