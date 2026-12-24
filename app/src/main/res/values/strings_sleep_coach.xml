@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sleep_coach_title">Sleep coach</string>
+    <string name="sleep_coach_need_data">At least 3 nights from the last 14 days are needed.</string>
+    <string name="sleep_coach_schedule">Go to bed at %1$s, wake up at %2$s</string>
+    <string name="sleep_coach_tip_longer">Try to sleep longer.</string>
+    <string name="sleep_coach_tip_bedtime">Go to bed at a more regular time.</string>
+    <string name="sleep_coach_tip_wake">Wake up at a more regular time.</string>
+    <string name="sleep_coach_tip_keep">Your routine is steady. Keep it up.</string>
+</resources>

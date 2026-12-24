@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sleep_coach_title">Тренер сна</string>
+    <string name="sleep_coach_need_data">Нужно хотя бы 3 ночи за последние 14 дней.</string>
+    <string name="sleep_coach_schedule">Ложитесь в %1$s, вставайте в %2$s</string>
+    <string name="sleep_coach_tip_longer">Постарайтесь спать дольше.</string>
+    <string name="sleep_coach_tip_bedtime">Ложитесь примерно в одно и то же время.</string>
+    <string name="sleep_coach_tip_wake">Вставайте примерно в одно и то же время.</string>
+    <string name="sleep_coach_tip_keep">Режим стабильный. Так держать.</string>
+</resources>
