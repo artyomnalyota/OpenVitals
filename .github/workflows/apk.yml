@@ -1,7 +1,7 @@
 name: apk
 on:
   push:
-    branches: [sleep-coach]
+    branches: [main, sleep-coach]
 permissions:
   contents: read
 jobs:
