@@ -1,0 +1,20 @@
+name: apk
+on:
+  push:
+    branches: [main, sleep-coach]
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          submodules: true
+      - run: echo "GRADLE_USER_HOME=$RUNNER_TEMP/gradle-user-home" >> "$GITHUB_ENV"
+      - uses: gradle/actions/setup-gradle@v5
+      - run: scripts/ci-android-gradle.sh :app:assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: openvitals-sleep-coach
+          path: app/build/outputs/apk/debug/*.apk

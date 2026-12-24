@@ -54,6 +54,7 @@ fun SleepScreen(
             syncPaused = hcUx.syncPaused,
             sectionListState = sectionContext.listState,
         ) { period ->
+            if (!state.isLoading) item { SleepCoachCard(state) }
             when {
                 state.selectedRange == TimeRange.DAY && display.dailySummary != null -> {
                     sleepDayContent(
